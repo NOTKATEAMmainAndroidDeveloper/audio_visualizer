@@ -24,7 +24,7 @@
 //  - https://android.googlesource.com/platform/frameworks/av/+/android-5.1.1_r18/media/libmedia/Visualizer.cpp
 
 
-#include "AndroidFFT.h"
+#include "include/AndroidFFT.h"
 
 #define LOG_FFT_SIZE 10
 #define MAX_FFT_SIZE (1 << LOG_FFT_SIZE)

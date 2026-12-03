@@ -5,6 +5,9 @@
 //  Created by Eittipat K on 14/11/2567 BE.
 //
 import AVFoundation
+#if SWIFT_PACKAGE
+import AudioVisualizerFFT
+#endif
 
 class MiniAudioPlayer {
     
